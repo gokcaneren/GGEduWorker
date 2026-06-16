@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gok\\Desktop\\.net\\GGEduWorker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80E963CE-51D8-057B-C917-B2FF60916700}|GGEduWorker.API\\GGEduWorker.API.csproj|c:\\users\\gok\\desktop\\.net\\ggeduworker\\ggeduworker.api\\extensions\\hangfireconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E963CE-51D8-057B-C917-B2FF60916700}|GGEduWorker.API\\GGEduWorker.API.csproj|solutionrelative:ggeduworker.api\\extensions\\hangfireconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E963CE-51D8-057B-C917-B2FF60916700}|GGEduWorker.API\\GGEduWorker.API.csproj|c:\\users\\gok\\desktop\\.net\\ggeduworker\\ggeduworker.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E963CE-51D8-057B-C917-B2FF60916700}|GGEduWorker.API\\GGEduWorker.API.csproj|solutionrelative:ggeduworker.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67316148-69F2-4952-8A02-2ED31C618F25}|GGEduWorker.Core\\GGEduWorker.Core.csproj|c:\\users\\gok\\desktop\\.net\\ggeduworker\\ggeduworker.core\\jobs\\ibookingchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67316148-69F2-4952-8A02-2ED31C618F25}|GGEduWorker.Core\\GGEduWorker.Core.csproj|solutionrelative:ggeduworker.core\\jobs\\ibookingchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67316148-69F2-4952-8A02-2ED31C618F25}|GGEduWorker.Core\\GGEduWorker.Core.csproj|c:\\users\\gok\\desktop\\.net\\ggeduworker\\ggeduworker.core\\constants\\jobcontstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67316148-69F2-4952-8A02-2ED31C618F25}|GGEduWorker.Core\\GGEduWorker.Core.csproj|solutionrelative:ggeduworker.core\\constants\\jobcontstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E963CE-51D8-057B-C917-B2FF60916700}|GGEduWorker.API\\GGEduWorker.API.csproj|c:\\users\\gok\\desktop\\.net\\ggeduworker\\ggeduworker.api\\jobs\\bookingchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E963CE-51D8-057B-C917-B2FF60916700}|GGEduWorker.API\\GGEduWorker.API.csproj|solutionrelative:ggeduworker.api\\jobs\\bookingchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HangFireConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Gok\\Desktop\\.net\\GGEduWorker\\GGEduWorker.API\\Extensions\\HangFireConfiguration.cs",
+              "RelativeDocumentMoniker": "GGEduWorker.API\\Extensions\\HangFireConfiguration.cs",
+              "ToolTip": "C:\\Users\\Gok\\Desktop\\.net\\GGEduWorker\\GGEduWorker.API\\Extensions\\HangFireConfiguration.cs",
+              "RelativeToolTip": "GGEduWorker.API\\Extensions\\HangFireConfiguration.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:41:33.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JobContstants.cs",
+              "DocumentMoniker": "C:\\Users\\Gok\\Desktop\\.net\\GGEduWorker\\GGEduWorker.Core\\Constants\\JobContstants.cs",
+              "RelativeDocumentMoniker": "GGEduWorker.Core\\Constants\\JobContstants.cs",
+              "ToolTip": "C:\\Users\\Gok\\Desktop\\.net\\GGEduWorker\\GGEduWorker.Core\\Constants\\JobContstants.cs",
+              "RelativeToolTip": "GGEduWorker.Core\\Constants\\JobContstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T08:29:20.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Gok\\Desktop\\.net\\GGEduWorker\\GGEduWorker.API\\Program.cs",
+              "RelativeDocumentMoniker": "GGEduWorker.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Gok\\Desktop\\.net\\GGEduWorker\\GGEduWorker.API\\Program.cs",
+              "RelativeToolTip": "GGEduWorker.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T08:28:33.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingChecker.cs",
+              "DocumentMoniker": "C:\\Users\\Gok\\Desktop\\.net\\GGEduWorker\\GGEduWorker.API\\Jobs\\BookingChecker.cs",
+              "RelativeDocumentMoniker": "GGEduWorker.API\\Jobs\\BookingChecker.cs",
+              "ToolTip": "C:\\Users\\Gok\\Desktop\\.net\\GGEduWorker\\GGEduWorker.API\\Jobs\\BookingChecker.cs",
+              "RelativeToolTip": "GGEduWorker.API\\Jobs\\BookingChecker.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T08:15:21.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IBookingChecker.cs",
+              "DocumentMoniker": "C:\\Users\\Gok\\Desktop\\.net\\GGEduWorker\\GGEduWorker.Core\\Jobs\\IBookingChecker.cs",
+              "RelativeDocumentMoniker": "GGEduWorker.Core\\Jobs\\IBookingChecker.cs",
+              "ToolTip": "C:\\Users\\Gok\\Desktop\\.net\\GGEduWorker\\GGEduWorker.Core\\Jobs\\IBookingChecker.cs",
+              "RelativeToolTip": "GGEduWorker.Core\\Jobs\\IBookingChecker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T08:13:43.61Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

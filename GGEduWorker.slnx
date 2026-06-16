@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GGEduWorker.API/GGEduWorker.API.csproj" />
+  <Project Path="GGEduWorker.Core/GGEduWorker.Core.csproj" Id="67316148-69f2-4952-8a02-2ed31c618f25" />
+  <Project Path="GGEduWorker.Infrastructure/GGEduWorker.Infrastructure.csproj" Id="1797ffe0-cccd-4ed2-a7a6-64cebcc4d1fc" />
+</Solution>
